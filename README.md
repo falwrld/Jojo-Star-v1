@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌟 JoJo Star Gerador de Marcas Estelares
 
-# Run and deploy your AI Studio app
+O **jojo star** é uma ferramenta autoral de design generativo que permite criar, personalizar e catalogar formas estelares complexas. Originalmente inspirado na estética de "JoJo's Bizarre Adventure", o projeto evoluiu de um simples gerador para uma plataforma com persistência de dados em nuvem.
 
-This contains everything you need to run your app locally.
+## 🚀 Diferenciais Competitivos (Fase 2)
+Para esta etapa de inovação, foram implementados 4 recursos fundamentais utilizando o ecossistema Firebase:
 
-View your app in AI Studio: https://ai.studio/apps/de0ad94a-707a-4cba-95b4-4545508e3fd1
+1.  **Stellar Auth (Firebase Authentication):** Sistema de login seguro via Google, permitindo que cada usuário tenha sua própria "linhagem" de estrelas.
+2.  **Private Nebula (Cloud Firestore):** Persistência de dados para salvar configurações personalizadas (pontas, brilho, cor, velocidade e 3D).
+3.  **Galeria Dinâmica:** Painel lateral para gerenciamento, visualização e recuperação instantânea de designs salvos.
+4.  **Interface Adaptativa:** Design moderno com suporte a Dark/Light mode e tradução completa para Português.
 
-## Run Locally
+## 🛠️ Tecnologias Utilizadas
+- **React + TypeScript**
+- **Tailwind CSS** (Estilização)
+- **Lucide-React** (Ícones)
+- **Framer Motion** (Animações e 3D)
+- **Firebase** (Auth e Firestore)
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 📦 Como rodar o projeto
+1. Clone o repositório.
+2. Instale as dependências: `npm install`.
+3. Configure suas chaves do Firebase no arquivo de configuração.
+4. Inicie o servidor: `npm run dev`.
